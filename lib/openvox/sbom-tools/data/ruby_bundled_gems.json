@@ -1,5 +1,5 @@
 {
-  "version": "5.34.0",
+  "version": "5.36.0",
   "info": "Bundled gems get automatically installed alongside Ruby, but can be removed. When using bundler, they need to be added to the project's Gemfile.",
   "gems": [
     {
@@ -11,6 +11,7 @@
       "rubygemsLink": "https://rubygems.org/gems/abbrev",
       "rdocLink": "https://rubyapi.org/o/abbrev",
       "versions": {
+        "4.1": "0.1.2",
         "4.0": "0.1.2",
         "3.4": "0.1.2"
       }
@@ -27,6 +28,7 @@
         "Array#pack('m') / String#unpack('m')": "https://idiosyncratic-ruby.com/4-what-the-pack.html#m--base64-encoding-rfc-2045"
       },
       "versions": {
+        "4.1": "0.3.0",
         "4.0": "0.3.0",
         "3.4": "0.2.0"
       }
@@ -44,6 +46,7 @@
         "benchmark-driver": "https://github.com/benchmark-driver/benchmark-driver"
       },
       "versions": {
+        "4.1": "0.5.0",
         "4.0": "0.5.0"
       }
     },
@@ -56,6 +59,7 @@
       "rubygemsLink": "https://rubygems.org/gems/bigdecimal",
       "rdocLink": "https://rubyapi.org/o/bigdecimal",
       "versions": {
+        "4.1": "4.1.4",
         "4.0": "4.0.1",
         "3.4": "3.1.8"
       }
@@ -72,6 +76,7 @@
         "smarter_csv": "https://github.com/tilo/smarter_csv"
       },
       "versions": {
+        "4.1": "3.4.0",
         "4.0": "3.3.5",
         "3.4": "3.3.2"
       }
@@ -90,6 +95,8 @@
         "debase": "https://github.com/ruby-debug/debase"
       },
       "versions": {
+        "4.1":   "1.13.3",
+
         "4.0":   "1.11.1",
 
         "3.4":   "1.11.0",
@@ -140,6 +147,7 @@
       "rubygemsLink": "https://rubygems.org/gems/drb",
       "rdocLink": "https://rubyapi.org/o/drb",
       "versions": {
+        "4.1": "2.3.2",
         "4.0": "2.2.3",
         "3.4": "2.2.1"
       }
@@ -157,6 +165,7 @@
         "FFI": "https://github.com/ffi/ffi"
       },
       "versions": {
+        "4.1": "1.1.9",
         "4.0": "1.1.8"
       }
     },
@@ -175,6 +184,7 @@
         "rationalist": "https://github.com/janlelis/rationalist"
       },
       "versions": {
+        "4.1": "0.2.1",
         "4.0": "0.2.1",
         "3.4": "0.2.1"
       }
@@ -193,6 +203,7 @@
         "ripl": "https://github.com/cldwalker/ripl"
       },
       "versions": {
+        "4.1":   "1.19.0",
         "4.0":   "1.16.0"
       }
     },
@@ -214,6 +225,7 @@
         "micrologger": "https://github.com/janlelis/micrologger"
       },
       "versions": {
+        "4.1": "1.7.0",
         "4.0": "1.7.0"
       }
     },
@@ -229,6 +241,7 @@
         "numo-narray": "https://github.com/ruby-numo/numo-narray"
       },
       "versions": {
+        "4.1": "0.4.3",
         "4.0": "0.4.3",
         "3.4": "0.4.2",
         "3.3": "0.4.2",
@@ -248,6 +261,7 @@
         "rspec": "https://github.com/rspec/rspec-metagem"
       },
       "versions": {
+        "4.1": "6.1.0",
         "4.0": "6.0.0",
         "3.4": "5.25.4",
         "3.3": "5.20.0",
@@ -273,6 +287,7 @@
       "rubygemsLink": "https://rubygems.org/gems/mutex_m",
       "rdocLink": "https://rubyapi.org/o/mutex_m",
       "versions": {
+        "4.1": "0.4.0",
         "4.0": "0.4.0",
         "3.4": "0.3.0"
       }
@@ -283,6 +298,7 @@
       "autoRequire": false,
       "description": "Support for FTP ([File Transfer Protocol](https://en.wikipedia.org/wiki/File_Transfer_Protocol))",
       "sourceRepository": "https://github.com/ruby/net-ftp",
+      "removed": true,
       "rubygemsLink": "https://rubygems.org/gems/net-ftp",
       "rdocLink": "https://www.rubydoc.info/gems/net-ftp",
       "notes": "The version included in Ruby 3.3.3 was missing its dependencies (fixed in Ruby 3.3.4).",
@@ -317,6 +333,8 @@
       "rdocLink": "https://www.rubydoc.info/gems/net-imap",
       "notes": "The version included in Ruby 3.3.3 was missing its dependencies (fixed in Ruby 3.3.4).",
       "versions": {
+        "4.1":   "0.7.0",
+
         "4.0":   "0.6.4.1",
         "4.0.5": "0.6.2",
         "4.0.4": "0.6.2",
@@ -372,6 +390,7 @@
       "autoRequire": false,
       "description": "Support for POP3 ([Post Office Protocol](https://en.wikipedia.org/wiki/Post_Office_Protocol))",
       "sourceRepository": "https://github.com/ruby/net-pop",
+      "removed": true,
       "rubygemsLink": "https://rubygems.org/gems/net-pop",
       "rdocLink": "https://www.rubydoc.info/gems/net-pop",
       "notes": "The version included in Ruby 3.3.3 was missing its dependencies (fixed in Ruby 3.3.4).",
@@ -392,6 +411,8 @@
       "rubygemsLink": "https://rubygems.org/gems/net-smtp",
       "rdocLink": "https://www.rubydoc.info/gems/net-smtp",
       "versions": {
+        "4.1":   "0.5.2",
+
         "4.0":   "0.5.1",
 
         "3.4":   "0.5.0",
@@ -445,6 +466,7 @@
       "rubygemsLink": "https://rubygems.org/gems/nkf",
       "rdocLink": "https://rubyapi.org/o/nkf",
       "versions": {
+        "4.1": "0.3.0",
         "4.0": "0.2.0",
         "3.4": "0.2.0"
       }
@@ -462,6 +484,7 @@
         "signal_lamp": "https://github.com/JEG2/signal_lamp"
       },
       "versions": {
+        "4.1": "0.1.2",
         "4.0": "0.1.2",
         "3.4": "0.1.2"
       }
@@ -478,6 +501,7 @@
         "Hash": "https://ruby-doc.org/core/Hash.html"
       },
       "versions": {
+        "4.1": "0.6.3",
         "4.0": "0.6.3"
       }
     },
@@ -490,6 +514,8 @@
       "rubygemsLink": "https://rubygems.org/gems/power_assert",
       "rdocLink": "https://www.rubydoc.info/gems/power_assert",
       "versions": {
+        "4.1":   "3.1.1",
+
         "4.0":   "3.0.1",
 
         "3.4":   "2.0.5",
@@ -533,11 +559,29 @@
       "rdocLink": "https://www.rubydoc.info/gems/prime",
       "notes": "The version included in Ruby 3.3.3 was missing its dependencies (fixed in Ruby 3.3.4).",
       "versions": {
+        "4.1": "0.1.4",
         "4.0": "0.1.4",
         "3.4": "0.1.3",
         "3.3": "0.1.2",
         "3.2": "0.1.2",
         "3.1": "0.1.2"
+      }
+    },
+        {
+      "gem": "prism",
+      "native": true,
+      "autoRequire": false,
+      "description": "Prism is a portable, error tolerant, and maintainable recursive descent parser for the Ruby language",
+      "sourceRepository": "https://github.com/ruby/prism",
+      "rubygemsLink": "https://rubygems.org/gems/prism",
+      "rdocLink": "https://gemdocs.org/gems/prism",
+      "alternatives": {
+        "ripper": "https://stdgems.org/ripper",
+        "parser": "https://github.com/whitequark/parser",
+        "ruby_parser": "https://github.com/seattlerb/ruby_parser"
+      },
+      "versions": {
+        "4.1":   "2.3.0"
       }
     },
     {
@@ -549,6 +593,7 @@
       "rubygemsLink": "https://rubygems.org/gems/pstore",
       "rdocLink": "https://rubyapi.org/o/pstore",
       "versions": {
+        "4.1":   "0.3.0",
         "4.0":   "0.2.1",
         "4.0.1": "0.2.0",
         "4.0.0": "0.2.0"
@@ -569,6 +614,7 @@
         "ebnf": "https://github.com/dryruby/ebnf"
       },
       "versions": {
+        "4.1": "1.8.1",
         "4.0": "1.8.1",
         "3.4": "1.8.1",
         "3.3": "1.7.3"
@@ -586,6 +632,8 @@
         "thor": "https://github.com/rails/thor"
       },
       "versions": {
+        "4.1": "13.4.1",
+
         "4.0": "13.3.1",
 
         "3.4": "13.2.1",
@@ -632,6 +680,8 @@
       "rubygemsLink": "https://rubygems.org/gems/rbs",
       "rdocLink": "https://www.rubydoc.info/gems/rbs",
       "versions": {
+        "4.1": "4.4.0",
+
         "4.0": "3.10.0",
 
         "3.4": "3.8.0",
@@ -663,7 +713,9 @@
         "YARD": "https://yardoc.org/"
       },
       "versions": {
-       "4.0": "7.0.4",
+        "4.1": "8.2.0",
+
+        "4.0": "7.0.4",
         "4.0.4": "7.0.3",
         "4.0.3": "7.0.3",
         "4.0.2": "7.0.3",
@@ -684,6 +736,7 @@
         "rb-readline": "https://github.com/ConnorAtherton/rb-readline"
       },
       "versions": {
+        "4.1": "0.0.4",
         "4.0": "0.0.4"
       }
     },
@@ -700,6 +753,7 @@
         "rb-readline": "https://github.com/ConnorAtherton/rb-readline"
       },
       "versions": {
+        "4.1":   "0.8.0",
         "4.0":   "0.6.3"
       }
     },
@@ -712,6 +766,7 @@
       "rubygemsLink": "https://rubygems.org/gems/repl_type_completor",
       "rdocLink": "https://rubydoc.info/gems/repl_type_completor",
       "versions": {
+        "4.1": "0.1.18",
         "4.0": "0.1.12",
         "3.4": "0.1.9"
       }
@@ -730,6 +785,7 @@
         "em-resolv-replace": "https://github.com/gmodarelli/em-resolv-replace"
       },
       "versions": {
+        "4.1": "0.1.2",
         "4.0": "0.1.1",
         "3.4": "0.1.1"
       }
@@ -743,6 +799,8 @@
       "rubygemsLink": "https://rubygems.org/gems/rexml",
       "rdocLink": "https://www.rubydoc.info/gems/rexml",
       "versions": {
+        "4.1":   "3.5.2",
+
         "4.0":   "3.4.4",
 
         "3.4":   "3.4.4",
@@ -801,6 +859,7 @@
       "rubygemsLink": "https://rubygems.org/gems/rinda",
       "rdocLink": "https://ruby-doc.org/3.2.0/stdlibs/rinda/table_of_contents.html",
       "versions": {
+        "4.1": "0.2.1",
         "4.0": "0.2.0",
         "3.4": "0.2.0"
       }
@@ -814,6 +873,8 @@
       "rubygemsLink": "https://rubygems.org/gems/rss",
       "rdocLink": "https://www.rubydoc.info/gems/rss",
       "versions": {
+        "4.1":   "0.3.4",
+
         "4.0":   "0.3.2",
 
         "3.4":   "0.3.1",
@@ -858,6 +919,7 @@
         "rspec": "https://github.com/rspec/rspec-metagem"
       },
       "versions": {
+        "4.1": "3.8.0",
         "4.0": "3.7.5",
         "3.4": "3.6.7",
         "3.3": "3.6.1",
@@ -887,8 +949,21 @@
         "yell-adapters-syslog": "https://github.com/rudionrails/yell/wiki/additional-adapters-syslog"
       },
       "versions": {
+        "4.1": "0.4.0",
         "4.0": "0.3.0",
         "3.4": "0.2.0"
+      }
+    },
+    {
+      "gem": "tsort",
+      "native": false,
+      "autoRequire": false,
+      "description": "Topological sorting using [Tarjan’s algorithm](https://en.wikipedia.org/wiki/Tarjan%27s_strongly_connected_components_algorithm), which finds [strongly connected components](https://en.wikipedia.org/wiki/Strongly_connected_component) in [graphs](https://en.wikipedia.org/wiki/Graph_%28abstract_data_type%29)",
+      "sourceRepository": "https://github.com/ruby/tsort",
+      "rubygemsLink": "https://rubygems.org/gems/tsort",
+      "rdocLink": "https://rubyapi.org/o/tsort",
+      "versions": {
+        "4.1": "0.2.0"
       }
     },
     {
@@ -900,6 +975,8 @@
       "rubygemsLink": "https://rubygems.org/gems/typeprof",
       "rdocLink": "https://www.rubydoc.info/gems/typeprof",
       "versions": {
+        "4.1": "0.33.3",
+
         "4.0": "0.31.1",
 
         "3.4": "0.30.1",
@@ -918,6 +995,18 @@
       }
     },
     {
+      "gem": "win32-registry",
+      "native": false,
+      "autoRequire": false,
+      "description": "Allows you to call Windows Registry APIs",
+      "sourceRepository": "https://github.com/ruby/win32-registry",
+      "rubygemsLink": "https://rubygems.org/gems/win32-registry",
+      "rdocLink": null,
+      "versions": {
+        "4.1": "0.1.2"
+      }
+    },
+    {
       "gem": "win32ole",
       "native": true,
       "autoRequire": false,
@@ -926,6 +1015,7 @@
       "rubygemsLink": "https://rubygems.org/gems/win32ole",
       "rdocLink": "https://rubyapi.org/o/win32ole",
       "versions": {
+        "4.1": "1.9.3",
         "4.0": "1.9.2"
       }
     },
